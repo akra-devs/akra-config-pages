@@ -4,9 +4,9 @@
   "apps": {
     "key-ddal": {
       "status": "published",
-      "revision": "android-1.0.14-notice-20261130t051348z",
-      "sequence": 11,
-      "expiresAt": "2026-12-30T05:13:48Z"
+      "revision": "tiny-snacks-launch-20261204",
+      "sequence": 12,
+      "expiresAt": "2027-01-03T06:29:59Z"
     }
   }
 }

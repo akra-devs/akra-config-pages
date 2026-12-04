@@ -2,75 +2,75 @@
   "schemaVersion": 2,
   "appId": "key-ddal",
   "channel": "production",
-  "revision": "android-1.0.14-notice-20261130t051348z",
-  "sequence": 11,
-  "previousRevision": "android-1.0.13-notice-only-20261127t171002z",
-  "publishedAt": "2026-11-30T05:13:48Z",
-  "notBefore": "2026-11-30T05:13:48Z",
-  "expiresAt": "2026-12-30T05:13:48Z",
+  "revision": "tiny-snacks-launch-20261204",
+  "sequence": 12,
+  "previousRevision": "android-1.0.14-notice-20261130t051348z",
+  "publishedAt": "2026-12-04T06:29:59Z",
+  "notBefore": "2026-12-04T06:29:59Z",
+  "expiresAt": "2027-01-03T06:29:59Z",
   "artifacts": {
     "runtime-config.json": {
-      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/android-1.0.14-notice-20261130t051348z/runtime-config.json",
-      "sha256": "b9fb44563aa71ff192d9b2a90b79f94626d898a5c74ef096b577355ec9e46617",
-      "bytes": 3006,
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/tiny-snacks-launch-20261204/runtime-config.json",
+      "sha256": "f0c8dd6c7c9a4bba73f854ae9fd8d75dfb6982270a1059d27c29f14247669902",
+      "bytes": 3517,
       "contentType": "application/json"
     },
     "product-catalog.json": {
-      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/android-1.0.14-notice-20261130t051348z/product-catalog.json",
-      "sha256": "629efc50964a345ee3b250061ebe543eba6bde01b99d6b4a6ec97141a1bc874b",
-      "bytes": 1437,
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/tiny-snacks-launch-20261204/product-catalog.json",
+      "sha256": "c56add803adce55215c053dce2f511f8e52b77a046034e26bfce408dd5524936",
+      "bytes": 1426,
       "contentType": "application/json"
     },
     "policy-manifest.json": {
-      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/android-1.0.14-notice-20261130t051348z/policy-manifest.json",
-      "sha256": "d94e6cfd77865ee10633bd298be668c6c0786f5a1a18e8ce08543c5b767a79f1",
-      "bytes": 2485,
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/tiny-snacks-launch-20261204/policy-manifest.json",
+      "sha256": "e708f8026a5b9f5fa79d3c579cc4040e999be98384df82abe421f82b5ebcaf1b",
+      "bytes": 2408,
       "contentType": "application/json"
     },
     "locales/en.json": {
-      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/android-1.0.14-notice-20261130t051348z/locales/en.json",
-      "sha256": "477e5a650d13174325b52190aaf16339cc0b71a63df6ca3d6ba7820b29d7a45f",
-      "bytes": 5010,
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/tiny-snacks-launch-20261204/locales/en.json",
+      "sha256": "b25d4c91b974343f8bb81806f7d189b228a4b3e32361e1bdf97be2a26eab6893",
+      "bytes": 5632,
       "contentType": "application/json"
     },
     "locales/ko.json": {
-      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/android-1.0.14-notice-20261130t051348z/locales/ko.json",
-      "sha256": "42df53cea15790667b63b38939e521feebac46dc0bf2ffa465a60e15d5a3bf05",
-      "bytes": 5643,
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/tiny-snacks-launch-20261204/locales/ko.json",
+      "sha256": "1c968facdae5ce48cd985b47045f0eb1c783a9727b6633b0d123be8014c06913",
+      "bytes": 6256,
       "contentType": "application/json"
     },
     "policies/privacy.en.md": {
-      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/android-1.0.14-notice-20261130t051348z/policies/privacy.en.md",
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/tiny-snacks-launch-20261204/policies/privacy.en.md",
       "sha256": "0e4f30dc3a9003faaa0cf2da2564354c86983655543f0fba7b075a1ddf9be1e7",
       "bytes": 7180,
       "contentType": "text/markdown; charset=utf-8"
     },
     "policies/privacy.ko.md": {
-      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/android-1.0.14-notice-20261130t051348z/policies/privacy.ko.md",
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/tiny-snacks-launch-20261204/policies/privacy.ko.md",
       "sha256": "100ef1022e8cf58645c56dc7d8c57ce1bdcbd27239e2b3cbd3fe62bd4cbe3a84",
       "bytes": 8328,
       "contentType": "text/markdown; charset=utf-8"
     },
     "policies/terms.en.md": {
-      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/android-1.0.14-notice-20261130t051348z/policies/terms.en.md",
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/tiny-snacks-launch-20261204/policies/terms.en.md",
       "sha256": "e552e50771511ceb65b4c641918aa1f07e6f1253ce59fdedbb6a6318fd4bf2a1",
       "bytes": 2018,
       "contentType": "text/markdown; charset=utf-8"
     },
     "policies/terms.ko.md": {
-      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/android-1.0.14-notice-20261130t051348z/policies/terms.ko.md",
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/tiny-snacks-launch-20261204/policies/terms.ko.md",
       "sha256": "7f2412fdaf0383726345e13ca238d94fb204eff39805edd3e9f9410ff08d4047",
       "bytes": 2340,
       "contentType": "text/markdown; charset=utf-8"
     },
     "policies/support.en.md": {
-      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/android-1.0.14-notice-20261130t051348z/policies/support.en.md",
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/tiny-snacks-launch-20261204/policies/support.en.md",
       "sha256": "eef66c2178960f1b92431b24cd54156453dfb63d2173661514abf0995a51b260",
       "bytes": 1110,
       "contentType": "text/markdown; charset=utf-8"
     },
     "policies/support.ko.md": {
-      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/android-1.0.14-notice-20261130t051348z/policies/support.ko.md",
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/tiny-snacks-launch-20261204/policies/support.ko.md",
       "sha256": "7730d8d71a384317846d1ec6314cd07e44e27a418eb14b259c6371b6e068e009",
       "bytes": 1380,
       "contentType": "text/markdown; charset=utf-8"
@@ -80,6 +80,6 @@
     "algorithm": "Ed25519",
     "canonicalization": "RFC8785",
     "keyId": "key-ddal-production-2026-09",
-    "value": "mLTR2LE9MIK8VgyL8Crluw-U_RJQblhq7KmOTMz4AnZPqHjPC_YjT9bWwqRrPSnxAhF_h3zxwgtT5H-sNXJoBQ"
+    "value": "ZKPO6DDGPybxCnZEwPA5FlzP5wv8T7HeolN3t96SJE9q2OCSQn-Ms-rGjy0hhNi2eN-7zqxWeQF38jYb8B_eBA"
   }
 }
