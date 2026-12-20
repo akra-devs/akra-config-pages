@@ -2,75 +2,75 @@
   "schemaVersion": 2,
   "appId": "key-ddal",
   "channel": "production",
-  "revision": "tiny-christmas-launch-20261217",
-  "sequence": 13,
-  "previousRevision": "tiny-snacks-launch-20261204",
-  "publishedAt": "2026-12-17T07:34:27Z",
-  "notBefore": "2026-12-17T07:34:27Z",
-  "expiresAt": "2027-01-16T07:34:27Z",
+  "revision": "fusion-launch-20261221",
+  "sequence": 15,
+  "previousRevision": "tiny-christmas-launch-20261217",
+  "publishedAt": "2026-12-20T23:33:24Z",
+  "notBefore": "2026-12-20T23:33:24Z",
+  "expiresAt": "2027-01-19T23:33:24Z",
   "artifacts": {
     "runtime-config.json": {
-      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/tiny-christmas-launch-20261217/runtime-config.json",
-      "sha256": "7b76b88ef8e993571b21261ed822b22eca56a760839bfcc2f7f82de90ccb669c",
-      "bytes": 4051,
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/fusion-launch-20261221/runtime-config.json",
+      "sha256": "420979c0d590366296585e367201cad074800d34c264a1d6f26e6f9916d98508",
+      "bytes": 4550,
       "contentType": "application/json"
     },
     "product-catalog.json": {
-      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/tiny-christmas-launch-20261217/product-catalog.json",
-      "sha256": "647584c5be3847172bcf466b2b21d6853613533e81bd0714b3d7c9be9db0140f",
-      "bytes": 1429,
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/fusion-launch-20261221/product-catalog.json",
+      "sha256": "17d9403b95ac985c53b4f26647f45c52e48798e3932453b1d988c51ec87e0c1c",
+      "bytes": 1421,
       "contentType": "application/json"
     },
     "policy-manifest.json": {
-      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/tiny-christmas-launch-20261217/policy-manifest.json",
-      "sha256": "d84c75c984bac4bfb20fbccaf27c8aa2ded7bbc6e5cf7fabd4f56bf001dcc7ad",
-      "bytes": 2429,
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/fusion-launch-20261221/policy-manifest.json",
+      "sha256": "9bcf2c625fa54277d21f725f16c1918d1afb75cd141a7a69479d48884877c167",
+      "bytes": 2373,
       "contentType": "application/json"
     },
     "locales/en.json": {
-      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/tiny-christmas-launch-20261217/locales/en.json",
-      "sha256": "c510b7352a8e350c1871cdfa51e25db511953ccf30d7ae3e21d468d663a03d8b",
-      "bytes": 6278,
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/fusion-launch-20261221/locales/en.json",
+      "sha256": "f49ca0a6b4bffbbb2a91943752bc7b3458d35d2f2ebb2e1a1a92182f50a0c840",
+      "bytes": 6863,
       "contentType": "application/json"
     },
     "locales/ko.json": {
-      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/tiny-christmas-launch-20261217/locales/ko.json",
-      "sha256": "7b90f3f84c8002a1fd9f3734d7310f2a10beccb8d0f5d194b694cf076ac1b3a4",
-      "bytes": 6977,
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/fusion-launch-20261221/locales/ko.json",
+      "sha256": "20de3009fa19a0d6a2f7af4db2444f97fb1a8a20e3b519a04958452698d83437",
+      "bytes": 7714,
       "contentType": "application/json"
     },
     "policies/privacy.en.md": {
-      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/tiny-christmas-launch-20261217/policies/privacy.en.md",
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/fusion-launch-20261221/policies/privacy.en.md",
       "sha256": "0e4f30dc3a9003faaa0cf2da2564354c86983655543f0fba7b075a1ddf9be1e7",
       "bytes": 7180,
       "contentType": "text/markdown; charset=utf-8"
     },
     "policies/privacy.ko.md": {
-      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/tiny-christmas-launch-20261217/policies/privacy.ko.md",
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/fusion-launch-20261221/policies/privacy.ko.md",
       "sha256": "100ef1022e8cf58645c56dc7d8c57ce1bdcbd27239e2b3cbd3fe62bd4cbe3a84",
       "bytes": 8328,
       "contentType": "text/markdown; charset=utf-8"
     },
     "policies/terms.en.md": {
-      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/tiny-christmas-launch-20261217/policies/terms.en.md",
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/fusion-launch-20261221/policies/terms.en.md",
       "sha256": "e552e50771511ceb65b4c641918aa1f07e6f1253ce59fdedbb6a6318fd4bf2a1",
       "bytes": 2018,
       "contentType": "text/markdown; charset=utf-8"
     },
     "policies/terms.ko.md": {
-      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/tiny-christmas-launch-20261217/policies/terms.ko.md",
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/fusion-launch-20261221/policies/terms.ko.md",
       "sha256": "7f2412fdaf0383726345e13ca238d94fb204eff39805edd3e9f9410ff08d4047",
       "bytes": 2340,
       "contentType": "text/markdown; charset=utf-8"
     },
     "policies/support.en.md": {
-      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/tiny-christmas-launch-20261217/policies/support.en.md",
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/fusion-launch-20261221/policies/support.en.md",
       "sha256": "eef66c2178960f1b92431b24cd54156453dfb63d2173661514abf0995a51b260",
       "bytes": 1110,
       "contentType": "text/markdown; charset=utf-8"
     },
     "policies/support.ko.md": {
-      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/tiny-christmas-launch-20261217/policies/support.ko.md",
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/fusion-launch-20261221/policies/support.ko.md",
       "sha256": "7730d8d71a384317846d1ec6314cd07e44e27a418eb14b259c6371b6e068e009",
       "bytes": 1380,
       "contentType": "text/markdown; charset=utf-8"
@@ -80,6 +80,6 @@
     "algorithm": "Ed25519",
     "canonicalization": "RFC8785",
     "keyId": "key-ddal-production-2026-09",
-    "value": "2CRW6JygxXlpWrzS26SwIn8DCyTB2aS5VDSKXaRlkkPtqrh7_meCcrZz-MYvcLB00yR6CKV4v9uLdc5lcGaUAw"
+    "value": "f57LR4X0b9NrVAAiGSVM9osbp8tjDAcT2dUn8FpC6mFUN-tdQxdPN1jSlB09LruCuV2KHAc7Qh1MgBJvr4FPBQ"
   }
 }

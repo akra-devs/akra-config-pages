@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "appId": "key-ddal",
+  "locale": "en",
+  "revision": "fusion-launch-20261221-v2",
+  "messages": {
+    "ads.rewarded.disclosure": {
+      "message": "Watch a rewarded ad to receive the reward shown in the app. No purchase is made.",
+      "placeholders": {}
+    },
+    "ads.unavailable.body": {
+      "message": "Ads are unavailable right now. You can continue using the app.",
+      "placeholders": {}
+    },
+    "common.ok": {
+      "message": "OK",
+      "placeholders": {}
+    },
+    "common.retry": {
+      "message": "Retry",
+      "placeholders": {}
+    },
+    "operations.active.body": {
+      "message": "The service is available.",
+      "placeholders": {}
+    },
+    "operations.active.title": {
+      "message": "Available",
+      "placeholders": {}
+    },
+    "operations.maintenance.body": {
+      "message": "We are performing scheduled maintenance. Please try again later.",
+      "placeholders": {}
+    },
+    "operations.maintenance.title": {
+      "message": "Under maintenance",
+      "placeholders": {}
+    },
+    "operations.paused.body": {
+      "message": "This service is temporarily paused. Please try again later.",
+      "placeholders": {}
+    },
+    "operations.paused.title": {
+      "message": "Temporarily unavailable",
+      "placeholders": {}
+    },
+    "operations.sunset.body": {
+      "message": "This service has ended. Visit support for available options.",
+      "placeholders": {}
+    },
+    "operations.sunset.title": {
+      "message": "Service ended",
+      "placeholders": {}
+    },
+    "operations.update.body": {
+      "message": "Update to version {version} or later to continue.",
+      "placeholders": {
+        "version": "string"
+      }
+    },
+    "operations.update.title": {
+      "message": "Update required",
+      "placeholders": {}
+    },
+    "policies.privacy.label": {
+      "message": "Privacy Policy",
+      "placeholders": {}
+    },
+    "policies.support.label": {
+      "message": "Support",
+      "placeholders": {}
+    },
+    "policies.terms.label": {
+      "message": "Terms of Use",
+      "placeholders": {}
+    },
+    "products.remove_ads.description": {
+      "message": "Remove non-rewarded advertising from this app. Optional rewarded ads may remain available.",
+      "placeholders": {}
+    },
+    "products.remove_ads.name": {
+      "message": "Remove ads",
+      "placeholders": {}
+    },
+    "products.first_forge_kit.description": {
+      "message": "A fixed starter set: 500 Key Shards, 20 Velvet Tactile switches, and one Strawberry Pudding keycap. No random contents.",
+      "placeholders": {}
+    },
+    "products.first_forge_kit.name": {
+      "message": "First Forge Kit",
+      "placeholders": {}
+    },
+    "purchases.pending.body": {
+      "message": "Your purchase is pending. Access will update after Google Play confirms it.",
+      "placeholders": {}
+    },
+    "purchases.restore.action": {
+      "message": "Restore purchases",
+      "placeholders": {}
+    },
+    "purchases.unavailable.body": {
+      "message": "Purchases are unavailable right now. Please try again later.",
+      "placeholders": {}
+    },
+    "notice.policy_support.title": {
+      "message": "Notices and support",
+      "placeholders": {}
+    },
+    "notice.policy_support.body": {
+      "message": "Our support pages now include the privacy policy and terms of use. You can also find them in Settings at any time.",
+      "placeholders": {}
+    },
+    "notice.policy_support.action": {
+      "message": "Visit support",
+      "placeholders": {}
+    },
+    "notice.tiny_ghosts_launch.title": {
+      "message": "Meet Tiny Ghosts",
+      "placeholders": {}
+    },
+    "notice.tiny_ghosts_launch.body": {
+      "message": "A playful little haunting has arrived in Key Ddal.\n\nDiscover 20 ghost keycaps and 20 ghost switches in Capsule, then give your keyboard a ghostly touch.",
+      "placeholders": {}
+    },
+    "notice.android_release_v1013.title": {
+      "message": "Key Ddal 1.0.13 update",
+      "placeholders": {}
+    },
+    "notice.android_release_v1013.body": {
+      "message": "The system keyboard remembers your last language and shows the right keys for date and time fields. The Tap Lab key is easier to reach in landscape. You can also find Tiny Ghosts in Capsule.",
+      "placeholders": {}
+    },
+    "notice.android_release_v1014.title": {
+      "message": "Key Ddal 1.0.14 update · Korean 3×4 keyboard",
+      "placeholders": {}
+    },
+    "notice.android_release_v1014.body": {
+      "message": "Open the Keyboard tab and choose Korean 3×4 (ㅣㆍㅡ) under Korean input method. We improved bottom-row taps, double-consonant input, and saving typing-sound settings. The app stays usable when startup ad preparation times out.\n\nVersion 1.0.13 also made the system keyboard remember your last language and show the right keys for date and time fields. The Tap Lab key is easier to reach in landscape.\n\nGet the latest version on Google Play.",
+      "placeholders": {}
+    },
+    "notice.tiny_snacks_launch.title": {
+      "message": "Tiny Snacks are here",
+      "placeholders": {}
+    },
+    "notice.tiny_snacks_launch.body": {
+      "message": "Discover 20 new keycaps in Capsule, inspired by snacks like fish-shaped pastries, spicy rice cakes, and fish cakes.",
+      "placeholders": {}
+    },
+    "notice.tiny_snacks_launch.body.artwork": {
+      "message": "asset:assets/art/runtime/tiny-snacks/renders/keycaps/bungeoppang-hero.webp\nassets/art/runtime/tiny-snacks/renders/keycaps/tteokbokki-hero.webp\nassets/art/runtime/tiny-snacks/renders/keycaps/fishcake-hero.webp",
+      "placeholders": {}
+    },
+    "notice.tiny_christmas_launch.title": {
+      "message": "🎄 Tiny Christmas is here!",
+      "placeholders": {}
+    },
+    "notice.tiny_christmas_launch.body": {
+      "message": "Santa’s stuck upside down in the chimney, and a kitten’s curled up in a box pretending to be a present. The tree says its star is too heavy.\n\nDiscover 20 new Christmas keycaps and 20 switches in Capsule.\n\nCheck the daily previews for Christmas keycaps you haven’t collected yet.",
+      "placeholders": {}
+    },
+    "notice.tiny_christmas_launch.body.artwork": {
+      "placeholders": {},
+      "message": "tiny-christmas-20261217-v1.png"
+    },
+    "notice.fusion_launch.title": {
+      "message": "Turn spare parts into new ones!",
+      "placeholders": {}
+    },
+    "notice.fusion_launch.body": {
+      "message": "Open Capsule to put your spare parts to use.\n\nFusion\nCombine spare parts of the same grade and choose a new part.\n\nTiny Series event\nGo to Capsule → Tiny draw. Trade 3 spare Rare parts for one keycap or switch. Every part across all four released Tiny Series has the same chance, including parts you already own.\n\nIf you don’t see Tiny draw, update Key Ddal on Google Play.",
+      "placeholders": {}
+    }
+  }
+}
