@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 2,
+  "appId": "key-ddal",
+  "channel": "production",
+  "revision": "tiny-fusion-20261221",
+  "sequence": 14,
+  "previousRevision": "tiny-christmas-launch-20261217",
+  "publishedAt": "2026-12-20T18:12:25Z",
+  "notBefore": "2026-12-20T18:12:25Z",
+  "expiresAt": "2027-01-19T18:12:25Z",
+  "artifacts": {
+    "runtime-config.json": {
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/tiny-fusion-20261221/runtime-config.json",
+      "sha256": "545dd25384cd4a3bf8a74aca9b2576bb2fb9749ce055003e699a4d66463e5785",
+      "bytes": 4151,
+      "contentType": "application/json"
+    },
+    "product-catalog.json": {
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/tiny-fusion-20261221/product-catalog.json",
+      "sha256": "dcec397938b14148446cb3cdc53c718a2da731022908a0f54b62d7f17b8d07ea",
+      "bytes": 1419,
+      "contentType": "application/json"
+    },
+    "policy-manifest.json": {
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/tiny-fusion-20261221/policy-manifest.json",
+      "sha256": "bdd371feef87b807a3d16583b305f032bd7fce883c5ae829dbcf6fbf762f8816",
+      "bytes": 2359,
+      "contentType": "application/json"
+    },
+    "locales/en.json": {
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/tiny-fusion-20261221/locales/en.json",
+      "sha256": "6a5cfe7d9f3c34fb020cb8044ef463ab4f160d8dbd79c25ef48070aa6e4c58e8",
+      "bytes": 6268,
+      "contentType": "application/json"
+    },
+    "locales/ko.json": {
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/tiny-fusion-20261221/locales/ko.json",
+      "sha256": "5235fc48a56ad41e439f9f933302208495dcc5d976c12992160ffa893a3fa7db",
+      "bytes": 6967,
+      "contentType": "application/json"
+    },
+    "policies/privacy.en.md": {
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/tiny-fusion-20261221/policies/privacy.en.md",
+      "sha256": "0e4f30dc3a9003faaa0cf2da2564354c86983655543f0fba7b075a1ddf9be1e7",
+      "bytes": 7180,
+      "contentType": "text/markdown; charset=utf-8"
+    },
+    "policies/privacy.ko.md": {
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/tiny-fusion-20261221/policies/privacy.ko.md",
+      "sha256": "100ef1022e8cf58645c56dc7d8c57ce1bdcbd27239e2b3cbd3fe62bd4cbe3a84",
+      "bytes": 8328,
+      "contentType": "text/markdown; charset=utf-8"
+    },
+    "policies/terms.en.md": {
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/tiny-fusion-20261221/policies/terms.en.md",
+      "sha256": "e552e50771511ceb65b4c641918aa1f07e6f1253ce59fdedbb6a6318fd4bf2a1",
+      "bytes": 2018,
+      "contentType": "text/markdown; charset=utf-8"
+    },
+    "policies/terms.ko.md": {
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/tiny-fusion-20261221/policies/terms.ko.md",
+      "sha256": "7f2412fdaf0383726345e13ca238d94fb204eff39805edd3e9f9410ff08d4047",
+      "bytes": 2340,
+      "contentType": "text/markdown; charset=utf-8"
+    },
+    "policies/support.en.md": {
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/tiny-fusion-20261221/policies/support.en.md",
+      "sha256": "eef66c2178960f1b92431b24cd54156453dfb63d2173661514abf0995a51b260",
+      "bytes": 1110,
+      "contentType": "text/markdown; charset=utf-8"
+    },
+    "policies/support.ko.md": {
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/tiny-fusion-20261221/policies/support.ko.md",
+      "sha256": "7730d8d71a384317846d1ec6314cd07e44e27a418eb14b259c6371b6e068e009",
+      "bytes": 1380,
+      "contentType": "text/markdown; charset=utf-8"
+    }
+  },
+  "signature": {
+    "algorithm": "Ed25519",
+    "canonicalization": "RFC8785",
+    "keyId": "key-ddal-production-2026-09",
+    "value": "vd5UtABqryB5x9TaF5M81Xvz46B8DM_wVKkaMCloJDKsIX_dxJ3_SyrBIxxzMm0OpJKUcScBL_BiQwpGggF3Cg"
+  }
+}
