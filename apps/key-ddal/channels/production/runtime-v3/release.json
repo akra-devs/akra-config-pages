@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 2,
+  "appId": "key-ddal",
+  "channel": "production",
+  "revision": "stationery-pool-25",
+  "sequence": 17,
+  "previousRevision": "fusion-launch-20261221-v2",
+  "publishedAt": "2026-12-22T03:59:37Z",
+  "notBefore": "2026-12-22T03:59:37Z",
+  "expiresAt": "2027-01-21T03:59:37Z",
+  "artifacts": {
+    "runtime-config.json": {
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/stationery-pool-25/runtime-config.json",
+      "sha256": "2cbcdf65db43048cd9b354c88e8848fef6189a32e71a3dd0f6fd11052fe34f8a",
+      "bytes": 4656,
+      "contentType": "application/json"
+    },
+    "product-catalog.json": {
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/stationery-pool-25/product-catalog.json",
+      "sha256": "0e7702b766969ed1035b0a13a280edd2b6b28ddfe9fa3c24dbc2cc0c3ba842f1",
+      "bytes": 1417,
+      "contentType": "application/json"
+    },
+    "policy-manifest.json": {
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/stationery-pool-25/policy-manifest.json",
+      "sha256": "a47e94ca5788625398a004e79cefd2e1e4ed36f5f380e8b2853ef68ae999c17e",
+      "bytes": 2345,
+      "contentType": "application/json"
+    },
+    "locales/en.json": {
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/stationery-pool-25/locales/en.json",
+      "sha256": "dffe88e6678c044261647e478a9fd2b3c55b1b3b099ec62a5db9c59962df3efa",
+      "bytes": 6859,
+      "contentType": "application/json"
+    },
+    "locales/ko.json": {
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/stationery-pool-25/locales/ko.json",
+      "sha256": "bfeb3a696688ba2ee3a3e1edf2081701f3dc985dcd6b6eba47998060d2530e47",
+      "bytes": 7710,
+      "contentType": "application/json"
+    },
+    "policies/privacy.en.md": {
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/stationery-pool-25/policies/privacy.en.md",
+      "sha256": "0e4f30dc3a9003faaa0cf2da2564354c86983655543f0fba7b075a1ddf9be1e7",
+      "bytes": 7180,
+      "contentType": "text/markdown; charset=utf-8"
+    },
+    "policies/privacy.ko.md": {
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/stationery-pool-25/policies/privacy.ko.md",
+      "sha256": "100ef1022e8cf58645c56dc7d8c57ce1bdcbd27239e2b3cbd3fe62bd4cbe3a84",
+      "bytes": 8328,
+      "contentType": "text/markdown; charset=utf-8"
+    },
+    "policies/terms.en.md": {
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/stationery-pool-25/policies/terms.en.md",
+      "sha256": "e552e50771511ceb65b4c641918aa1f07e6f1253ce59fdedbb6a6318fd4bf2a1",
+      "bytes": 2018,
+      "contentType": "text/markdown; charset=utf-8"
+    },
+    "policies/terms.ko.md": {
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/stationery-pool-25/policies/terms.ko.md",
+      "sha256": "7f2412fdaf0383726345e13ca238d94fb204eff39805edd3e9f9410ff08d4047",
+      "bytes": 2340,
+      "contentType": "text/markdown; charset=utf-8"
+    },
+    "policies/support.en.md": {
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/stationery-pool-25/policies/support.en.md",
+      "sha256": "eef66c2178960f1b92431b24cd54156453dfb63d2173661514abf0995a51b260",
+      "bytes": 1110,
+      "contentType": "text/markdown; charset=utf-8"
+    },
+    "policies/support.ko.md": {
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/stationery-pool-25/policies/support.ko.md",
+      "sha256": "7730d8d71a384317846d1ec6314cd07e44e27a418eb14b259c6371b6e068e009",
+      "bytes": 1380,
+      "contentType": "text/markdown; charset=utf-8"
+    }
+  },
+  "signature": {
+    "algorithm": "Ed25519",
+    "canonicalization": "RFC8785",
+    "keyId": "key-ddal-production-2026-09",
+    "value": "GMY05CoZfpFiBT8tXqc81lZuHwQWdWm15jY6EXrkQh0fsoOvIUAVQI4L9ORtwMP-yTmHLvO4OqztxNE4prwmAw"
+  }
+}
