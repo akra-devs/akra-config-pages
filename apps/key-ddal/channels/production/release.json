@@ -2,75 +2,75 @@
   "schemaVersion": 2,
   "appId": "key-ddal",
   "channel": "production",
-  "revision": "fusion-launch-20261221",
-  "sequence": 15,
-  "previousRevision": "tiny-christmas-launch-20261217",
-  "publishedAt": "2026-12-20T23:33:24Z",
-  "notBefore": "2026-12-20T23:33:24Z",
-  "expiresAt": "2027-01-19T23:33:24Z",
+  "revision": "stationery-launch-25",
+  "sequence": 18,
+  "previousRevision": "fusion-launch-20261221",
+  "publishedAt": "2026-12-22T06:05:03Z",
+  "notBefore": "2026-12-22T06:05:03Z",
+  "expiresAt": "2027-01-21T06:05:03Z",
   "artifacts": {
     "runtime-config.json": {
-      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/fusion-launch-20261221/runtime-config.json",
-      "sha256": "420979c0d590366296585e367201cad074800d34c264a1d6f26e6f9916d98508",
-      "bytes": 4550,
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/stationery-launch-25/runtime-config.json",
+      "sha256": "399c5fbb5151814ff0f394a0cd8bdde8541b70b1f4a71fd2f48a01cf043e4a90",
+      "bytes": 5061,
       "contentType": "application/json"
     },
     "product-catalog.json": {
-      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/fusion-launch-20261221/product-catalog.json",
-      "sha256": "17d9403b95ac985c53b4f26647f45c52e48798e3932453b1d988c51ec87e0c1c",
-      "bytes": 1421,
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/stationery-launch-25/product-catalog.json",
+      "sha256": "5d98eeae7d8ff622e870bb5e830a9a9be7b16459dc3d102850fcfd16fe3040fc",
+      "bytes": 1419,
       "contentType": "application/json"
     },
     "policy-manifest.json": {
-      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/fusion-launch-20261221/policy-manifest.json",
-      "sha256": "9bcf2c625fa54277d21f725f16c1918d1afb75cd141a7a69479d48884877c167",
-      "bytes": 2373,
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/stationery-launch-25/policy-manifest.json",
+      "sha256": "8a5033f393ca36d3f4cc13e87b0e457f2074a4870d461e63cd44ff2baf83002b",
+      "bytes": 2359,
       "contentType": "application/json"
     },
     "locales/en.json": {
-      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/fusion-launch-20261221/locales/en.json",
-      "sha256": "f49ca0a6b4bffbbb2a91943752bc7b3458d35d2f2ebb2e1a1a92182f50a0c840",
-      "bytes": 6863,
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/stationery-launch-25/locales/en.json",
+      "sha256": "3c3f80f6ff1c5bfe6b653797c13a94c3db0879bfd697a95df6e91474ca9a8172",
+      "bytes": 7370,
       "contentType": "application/json"
     },
     "locales/ko.json": {
-      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/fusion-launch-20261221/locales/ko.json",
-      "sha256": "20de3009fa19a0d6a2f7af4db2444f97fb1a8a20e3b519a04958452698d83437",
-      "bytes": 7714,
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/stationery-launch-25/locales/ko.json",
+      "sha256": "e0cc1130505f5cbd40f1d7097f38f99c4792c993cac5e3fd72a0381059b88100",
+      "bytes": 8341,
       "contentType": "application/json"
     },
     "policies/privacy.en.md": {
-      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/fusion-launch-20261221/policies/privacy.en.md",
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/stationery-launch-25/policies/privacy.en.md",
       "sha256": "0e4f30dc3a9003faaa0cf2da2564354c86983655543f0fba7b075a1ddf9be1e7",
       "bytes": 7180,
       "contentType": "text/markdown; charset=utf-8"
     },
     "policies/privacy.ko.md": {
-      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/fusion-launch-20261221/policies/privacy.ko.md",
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/stationery-launch-25/policies/privacy.ko.md",
       "sha256": "100ef1022e8cf58645c56dc7d8c57ce1bdcbd27239e2b3cbd3fe62bd4cbe3a84",
       "bytes": 8328,
       "contentType": "text/markdown; charset=utf-8"
     },
     "policies/terms.en.md": {
-      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/fusion-launch-20261221/policies/terms.en.md",
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/stationery-launch-25/policies/terms.en.md",
       "sha256": "e552e50771511ceb65b4c641918aa1f07e6f1253ce59fdedbb6a6318fd4bf2a1",
       "bytes": 2018,
       "contentType": "text/markdown; charset=utf-8"
     },
     "policies/terms.ko.md": {
-      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/fusion-launch-20261221/policies/terms.ko.md",
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/stationery-launch-25/policies/terms.ko.md",
       "sha256": "7f2412fdaf0383726345e13ca238d94fb204eff39805edd3e9f9410ff08d4047",
       "bytes": 2340,
       "contentType": "text/markdown; charset=utf-8"
     },
     "policies/support.en.md": {
-      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/fusion-launch-20261221/policies/support.en.md",
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/stationery-launch-25/policies/support.en.md",
       "sha256": "eef66c2178960f1b92431b24cd54156453dfb63d2173661514abf0995a51b260",
       "bytes": 1110,
       "contentType": "text/markdown; charset=utf-8"
     },
     "policies/support.ko.md": {
-      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/fusion-launch-20261221/policies/support.ko.md",
+      "url": "https://akra.kr/akra-config-pages/apps/key-ddal/releases/stationery-launch-25/policies/support.ko.md",
       "sha256": "7730d8d71a384317846d1ec6314cd07e44e27a418eb14b259c6371b6e068e009",
       "bytes": 1380,
       "contentType": "text/markdown; charset=utf-8"
@@ -80,6 +80,6 @@
     "algorithm": "Ed25519",
     "canonicalization": "RFC8785",
     "keyId": "key-ddal-production-2026-09",
-    "value": "f57LR4X0b9NrVAAiGSVM9osbp8tjDAcT2dUn8FpC6mFUN-tdQxdPN1jSlB09LruCuV2KHAc7Qh1MgBJvr4FPBQ"
+    "value": "Ey6AwV9G4gxUsBURuJBKTOM1He1PPikDBgxfvqLAZbLipWTEWSCCP4t1EozeyLykRvyZbEINO8eVrMijNtAIBw"
   }
 }
